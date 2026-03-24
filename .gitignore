@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output files
+output/
+
+# Environment variables (future)
+.env
+
+# OS junk
+.DS_Store
+
+# Notes
+notes.md
